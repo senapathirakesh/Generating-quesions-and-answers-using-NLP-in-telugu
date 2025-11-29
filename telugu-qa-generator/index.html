@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>తెలుగు NLP ప్రశ్న-జవాబు జనరేటర్</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>తెలుగు NLP ప్రశ్న-జవాబు జనరేటర్</h1>
+            <p>ఒక తెలుగు పేరాను నమోదు చేసి, సంబంధిత ప్రశ్నలు మరియు జవాబులను పొందండి</p>
+        </header>
+
+        <div class="input-section">
+            <textarea id="teluguInput" placeholder="తెలుగు పేరాను ఇక్కడ నమోదు చేయండి..." rows="8"></textarea>
+            <button id="processBtn" onclick="processTeluguText()">ప్రాసెస్ చేయి</button>
+        </div>
+
+        <div class="loading" id="loading" style="display: none;">
+            <div class="spinner"></div>
+            <p>ప్రాసెస్ చేస్తున్నాము...</p>
+        </div>
+
+        <div class="results-section" id="resultsSection" style="display: none;">
+            <h2>జనరేట్ చేసిన ప్రశ్నలు మరియు జవాబులు</h2>
+            <div id="qaResults"></div>
+        </div>
+
+        <div class="error" id="error" style="display: none;"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
